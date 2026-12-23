@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: conformancechecking4spark
+type: software
+authors:
+- family-names: Valencia-Parra
+  given-names: Álvaro
+- family-names: Varela-Vaca
+  given-names: Ángel Jesús
+- family-names: Gómez-López
+  given-names: María Teresa
+- family-names: Carmona
+  given-names: Josep
+- family-names: Bergenthum
+  given-names: Robin
+repository-code: https://github.com/IDEA-Research-Group/conformancechecking4spark
+preferred-citation:
+  type: article
+  title: Empowering conformance checking using Big Data through horizontal decomposition
+  authors:
+  - family-names: Valencia-Parra
+    given-names: Álvaro
+  - family-names: Varela-Vaca
+    given-names: Ángel Jesús
+  - family-names: Gómez-López
+    given-names: María Teresa
+  - family-names: Carmona
+    given-names: Josep
+  - family-names: Bergenthum
+    given-names: Robin
+  doi: 10.1016/j.is.2021.101731
+  journal: Information Systems
+  volume: 99
+  start: '101731'
+  year: 2021
+  month: 7
